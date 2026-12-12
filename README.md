@@ -1,38 +1,34 @@
-<!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=Shivam%20Tiwari&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=1st-Year%20CSE%20Student%20%7C%20Aspiring%20AI%2FML%20%26%20Computer%20Vision%20Engineer&descAlignY=60&descSize=16" width="100%"/>
-
-<!-- Dynamic Typing SVG -->
+<!-- Animated Typing Header -->
 <div align="center">
-  <a href="https://github.com/Shivam-38">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Computer+Vision+%26+3D+Robotics+Simulations;Exploring+Python%2C+OpenCV%2C+NumPy+%26+AI%2FML;Learning+by+building+%E2%80%94+one+commit+at+a+time+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&height=60&lines=Hi%2C+I'm+Shivam+Tiwari+%F0%9F%91%8B;1st-Year+CSE+Student+%7C+Aspiring+AI%2FML+Engineer" alt="Header Typing SVG" />
+</div>
+
+<!-- Animated Sub-tagline -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=700&lines=Turning+curiosity+into+intelligent+code+%F0%9F%A7%A0;Exploring+the+math%2C+logic+%26+algorithms+behind+AI%2FML;Building+from+first+principles+%E2%80%94+one+commit+at+a+time+%F0%9F%9A%80" alt="Sub-tagline Typing SVG" />
 </div>
 
 <br/>
 
 <!-- Status Badges -->
 <div align="center">
-  <img src="https://img.shields.io/badge/Focus-AI%2FML%20%26%20Computer%20Vision-1f6feb?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-Aspiring%20AI%2FML%20Engineer-1f6feb?style=for-the-badge&logo=tensorflow&logoColor=white" />
   <img src="https://img.shields.io/badge/Academic-1st%20Year%20B.Tech%20CSE-238636?style=for-the-badge&logo=academia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Building%20%26%20Learning-8957e5?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Mindset-Build%20%26%20Iterate-8957e5?style=for-the-badge&logo=github&logoColor=white" />
 </div>
 
 ---
 
 ### 👨‍💻 About Me
-- 🎓 **1st-Year B.Tech Computer Science & Engineering** student passionate about **Artificial Intelligence, Machine Learning, and Computer Vision**.
-- 🤖 Currently building gesture-controlled 3D robotics simulations and real-time vision pipelines.
-- 🛠️ Focused on hands-on engineering, hackathons, and open-source contributions.
+- 🎓 **1st-Year B.Tech Computer Science & Engineering** student fascinated by how machines learn, reason, and make decisions from data.
+- 🧠 Diving deep into the core foundations of **Artificial Intelligence & Machine Learning**—starting with strong problem-solving, algorithms, and clean code.
+- 🚀 Driven by curiosity, hackathons, and learning by building real projects from the ground up.
 
 ---
 
-### 🧠 Languages & AI / Vision Stack
-### 🧠 Languages & AI / Vision Stack
+### 💻 Languages
 <div align="left">
   <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white" />
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
 </div>
@@ -57,7 +53,6 @@
 
 ### 📫 Connect With Me
 <div align="center">
-  <!-- Replace the # with your actual LinkedIn and Email links -->
   <a href="YOUR_LINKEDIN_URL">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -69,8 +64,5 @@
 <br/>
 
 <div align="center">
-  <i>"Every expert was once a beginner."</i> ✨
+  <i>"Teaching machines to learn, while never stopping learning myself."</i> ✨
 </div>
-
-<!-- Animated Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=100&section=footer" width="100%"/>
