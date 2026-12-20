@@ -1,68 +1,115 @@
-<!-- Animated Typing Header -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&height=45&lines=Hi%2C+I'm+Shivam+Tiwari+%F0%9F%91%8B;1st-Year+CSE+%7C+Aspiring+AI%2FML+Engineer" alt="Header Typing SVG" />
-</div>
+<!-- Replace YOUR_GITHUB_USERNAME with your actual GitHub username --><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:1e3a5f,100:2563eb&text=Shivam%20Tiwari&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Building%20Ideas%20Into%20Technology&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/><a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Aspiring+AI%2FML+Engineer;Exploring+Computer+Vision;Learning+Python+%7C+OpenCV+%7C+NumPy;Building+Intelligent+Projects;Learning.+Building.+Innovating." alt="Typing SVG" />
+</a><br/><img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=2563eb&label=PROFILE+VIEWS" /></div>---
 
-<!-- Animated Sub-tagline -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=550&height=35&lines=Turning+curiosity+into+intelligent+code+%F0%9F%A7%A0;Exploring+the+math%2C+logic+%26+algorithms+behind+AI%2FML;Building+from+first+principles+%E2%80%94+one+commit+at+a+time+%F0%9F%9A%80" alt="Sub-tagline Typing SVG" />
-</div>
+"whoami"
 
-<br/>
+class Shivam:
+    def __init__(self):
+        self.name = "Shivam Tiwari"
+        self.education = "B.Tech CSE @ FIMT"
+        self.role = "Aspiring AI/ML Engineer"
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Computer Vision",
+            "Software Development"
+        ]
+        self.currently_learning = [
+            "Python",
+            "OpenCV",
+            "NumPy",
+            "MediaPipe"
+        ]
 
-<!-- Status Badges -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Focus-Aspiring%20AI%2FML%20Engineer-1f6feb?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Academic-1st%20Year%20B.Tech%20CSE-238636?style=for-the-badge&logo=academia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Mindset-Build%20%26%20Iterate-8957e5?style=for-the-badge&logo=github&logoColor=white" />
-</div>
+    def motto(self):
+        return "Learn. Build. Experiment. Repeat."
 
----
+I am a Computer Science Engineering student interested in understanding how technology works and building things that solve real-world problems.
 
-### 👨‍💻 About Me
-- 🎓 **1st-Year B.Tech Computer Science & Engineering** student fascinated by how machines learn, reason, and make decisions from data.
-- 🧠 Diving deep into the core foundations of **Artificial Intelligence & Machine Learning**—starting with strong problem-solving, algorithms, and clean code.
-- 🚀 Driven by curiosity, hackathons, and learning by building real projects from the ground up.
-
----
-
-### 💻 Languages
-<div align="left">
-  <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C_Programming-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-</div>
-
-### ⚙️ Tools & Environment
-<div align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git_Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-</div>
+Currently exploring Artificial Intelligence, Machine Learning and Computer Vision while strengthening my programming and software development fundamentals.
 
 ---
 
-### 📊 GitHub Analytics
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Shivam-38&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivam-38&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
-</div>
+"tech_stack.exe"
+
+Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,js" />
+</p>AI / ML & Computer Vision
+
+<p>
+<img src="https://skillicons.dev/icons?i=opencv" />
+<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+</p>Web Development & Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,fastapi" />
+</p>Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
+</p>---
+
+"featured_projects/"
+
+01. Gesture-Controlled Robotic Arm
+
+An interactive 3D robotic arm controlled through hand gestures.
+
+- Hand tracking using MediaPipe.
+- Real-time video processing with OpenCV.
+- 3D environment using Ursina.
+- NumPy for numerical operations.
+
+"Python" "MediaPipe" "OpenCV" "NumPy" "Ursina"
+
+02. Campus Lost & Found
+
+A platform designed to connect lost belongings with their owners.
+
+- FastAPI backend.
+- Lost and found item management.
+- Matching lost items with reported found items.
+
+"Python" "FastAPI" "API Development"
+
+03. CampusPath
+
+A platform concept for discovering useful student opportunities.
+
+- Internship and scholarship discovery.
+- Suspicious-link checking.
+- AI-powered assistance.
+
+"React" "Tailwind CSS" "TinyFish API"
 
 ---
 
-### 📫 Connect With Me
-<div align="center">
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</div>
+"github_stats/"
 
-<br/>
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" /><br/><img width="75%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" /><br/><img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="100%"/></div>---
 
-<div align="center">
-  <i>"Teaching machines to learn, while never stopping learning myself."</i> ✨
-</div>
+"currently_focusing_on/"
+
+- Strengthening Python programming fundamentals.
+- Learning OpenCV and MediaPipe.
+- Exploring Computer Vision applications.
+- Understanding Machine Learning concepts.
+- Building practical projects instead of only following tutorials.
+
+---
+
+"connect_with_me/"
+
+<div align="center"><a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a><a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a></div>---
+
+<div align="center">"The best way to predict the future is to build it."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1e3a5f,100:0f172a&height=100&section=footer"/></div>
