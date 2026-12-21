@@ -27,7 +27,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=350&lines=%3E%3E+ABOUT+ME;%3E%3E+WHOAMI" />
 </div>
 
-- 🎓 B.Tech CSE Student @ FIMT
+- 🎓 B.Tech CSE Student 
 - 🤖 Aspiring AI/ML Engineer
 - 👁️ Interested in Computer Vision
 - 🌱 Learning Python, OpenCV, NumPy & MediaPipe
