@@ -11,7 +11,7 @@
 <img src="https://img.shields.io/badge/GitHub-Shivam--38-111827?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://www.linkedin.com/">
+<a href="[https://www.linkedin.com/](https://www.linkedin.com/in/shivam-tiwari-344380438/)">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
