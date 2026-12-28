@@ -1,11 +1,13 @@
 <p align="center">
-  <img src="./assets/tech-sphere.svg" alt="Shivam T. — orbital toolbelt" width="100%" />
+  <img src="./assets/holographic-foil.svg" alt="Shivam Tiwari — Aspiring AI/ML Engineer" width="100%" />
 </p>
 
-### why this orbit
+### dossier
 
-I like learning by experimenting, building projects, and solving real-world problems with code. Each project helps me turn curiosity about AI/ML and computer vision into practical skills.
+Computer Science Engineering student exploring artificial intelligence, machine learning, and computer vision. I learn by building projects, experimenting with technology, and solving real-world problems.
 
-### what's at the center this week
+### encounters
 
-> I'm learning Python and exploring AI/ML concepts while building practical projects.
+- **learning** · Python and AI/ML concepts
+- **building** · practical projects in Python
+- **studying** · Computer Science Engineering
